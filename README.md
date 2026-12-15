@@ -1,16 +1,24 @@
-## Hi there 👋
+Hi, I'm Prerana Kumari 👋
+Aspiring Data Analyst and BI Developer with skills in SQL, Python, Excel, Power BI, and Tableau.
 
-<!--
-**PreranaRKumari333/PreranaRKumari333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 Tableau Dashboard
+Super Store Analytics Dashboard
+🔗 View Interactive Dashboard
 
-Here are some ideas to get you started:
+Tableau Public Profile
+🔗 https://public.tableau.com/app/profile/prerana.kumari.ramachandra
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Skills
+SQL
+Python
+Excel
+Power BI
+Tableau
+Data Analytics
+🚀 Projects
+Super Store Analytics Dashboard
+Smart Bookmark Manager (PERN Stack)
+Diabetic Retinopathy Detection
+📫 Connect
+GitHub: https://github.com/PreranaRKumari333
+Tableau Public: https://public.tableau.com/app/profile/prerana.kumari.ramachandra
